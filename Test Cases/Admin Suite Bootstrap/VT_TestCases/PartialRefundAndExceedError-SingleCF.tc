@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>PartialRefundAndExceedError-SingleCF</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>93d7eebb-9d1b-4bb4-a1a6-f970bf9e80f5</testCaseGuid>
+</TestCaseEntity>

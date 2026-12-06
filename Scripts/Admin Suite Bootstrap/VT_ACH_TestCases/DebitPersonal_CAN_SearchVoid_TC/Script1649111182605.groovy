@@ -54,7 +54,8 @@ String resText = "Fail"
 //String datText = today
 String resColumn = "Result"
 String datCloumn = "Date"
-String fileLoc = "C:\\KatalonData\\Bootstrap\\VT-ACH-Data.xlsx"
+//String fileLoc = "C:\\KatalonData\\Bootstrap\\VT-ACH-Data.xlsx"
+String fileLoc = "KatalonData/Bootstrap/VT-Misc-Data.xlsx"
 def numOfRows, dataFile, nameSheet
 
 
@@ -126,14 +127,14 @@ def numOfRows, dataFile, nameSheet
 					Thread.sleep(2000)
 					
 					WebUI.click(findTestObject(path_VT + 'a_Personal'))
-					Thread.sleep(2000)
+					WebUI.delay(5)
 					
 					WebUI.setText(findTestObject(path_DebitPersonal + 'input_clientAccountNumber'), 'CAN555ab')
 					WebUI.setText(findTestObject(path_DebitPersonal + 'input_confirmAccountNumber'), '25362145')
 						
 						
 					CustomKeywords.'adminSuiteBootstrap.debitPersonalsetData.debitPersonal_DataDriven'(row,dataFile)
-					Thread.sleep(2000)
+					WebUI.delay(5)
 					
 						
 						if (WebUI.verifyTextPresent('Transaction Successful', true))
@@ -154,16 +155,16 @@ def numOfRows, dataFile, nameSheet
 				
 				
 							WebUI.click(findTestObject(path_Receipt + 'button_Continue'))
-							Thread.sleep(2000)
+							WebUI.delay(5)
 				
 							//WebUI.click(findTestObject(path_VT + 'button_CCCreditOrVoid'))
 							WebUI.click(findTestObject(path_VT + 'a_Search Transactions'))
-							Thread.sleep(2000)
+							WebUI.delay(5)
 				
 							WebUI.selectOptionByLabel(findTestObject(path_CCSearch + 'select_SearchBy'),'Client Account Number' , false)
 							WebUI.setText(findTestObject(path_CCSearch + 'input_Search By_searchValue'),'CAN555ab')
 							WebUI.click(findTestObject(path_CCSearch + 'button_Submit'))
-							Thread.sleep(2000)
+							WebUI.delay(5)
 				
 					
 									
@@ -175,7 +176,7 @@ def numOfRows, dataFile, nameSheet
 							//WebUI.click(remIDLink)
 					
 							WebUI.click(findTestObject(path_SearchResults + 'button_PaymentID'))
-							Thread.sleep(2000)
+							WebUI.delay(5)
 					
 							WebUI.verifyTextPresent('Tender Type', true)
 							
@@ -187,18 +188,35 @@ def numOfRows, dataFile, nameSheet
 							
 					
 							WebUI.click(findTestObject(path_TranxDetails + 'a_Void this transaction'))
-							Thread.sleep(2000)
+							WebUI.delay(5)
 							
 							WebUI.verifyTextPresent('The following transaction will be voided', true)
 							WebUI.verifyTextPresent('Please press submit to continue', true)
 							
 							WebUI.click(findTestObject(path_TranxDetails + 'button_Submit'))
-							Thread.sleep(2000)
+							WebUI.delay(5)
 							
-							WebUI.verifyTextPresent('Transaction Successful', true)
-							WebUI.verifyTextPresent('Transaction Type', true)
-							WebUI.verifyTextPresent('Void', true)
+							//WebUI.verifyTextPresent('Transaction Successful', true)
+							
 
+							if (WebUI.verifyTextPresent('Transaction Successful', true))
+								{
+									println "Transaction Successful text is present on the Receipt page for Credit Transaction"
+									WebUI.verifyTextPresent('Transaction Type', true)
+									WebUI.verifyTextPresent('Void', true)
+									System.out.println('Pass Record Number: ' + row)
+									resText = "Pass"
+									CustomKeywords.'pages.WriteExcel.demoKey'(resText,datText,resColumn,datCloumn,fileLoc,nameSheet,row)
+								}
+								else
+								{
+									println "Transaction Successful text is not present on the Receipt page for Credit Transaction"
+									System.out.println('Fail Record Number: ' + row)
+									resText = "Fail"
+									CustomKeywords.'pages.WriteExcel.demoKey'(resText,datText,resColumn,datCloumn,fileLoc,nameSheet,row)
+								}
+							
+							
 						}
 						
 						

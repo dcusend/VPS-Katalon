@@ -54,7 +54,8 @@ String resText = "Fail"
 //String datText = today
 String resColumn = "Result"
 String datCloumn = "Date"
-String fileLoc = "C:\\KatalonData\\Bootstrap\\VT-Misc-Data.xlsx"
+//String fileLoc = "C:\\KatalonData\\Bootstrap\\VT-Misc-Data.xlsx"
+String fileLoc = "KatalonData/Bootstrap/VT-Misc-Data.xlsx"
 def numOfRows, dataFile, nameSheet
 
 
@@ -131,12 +132,12 @@ def numOfRows, dataFile, nameSheet
 						//def authOnlyKeyboardEntryLink = WebUI.modifyObjectProperty(findTestObject(path_VT + 'a_KeyboardEntry_Sale'),'href','equals',hrefAppID,true)
 						def authOnlyKeyboardEntryLink = WebUI.modifyObjectProperty(findTestObject(path_VT + 'a_KeyboardEntry_Auth'),'href','equals',hrefAppID,true)
 						WebUI.click(authOnlyKeyboardEntryLink)
-						Thread.sleep(2000)
+						WebUI.delay(5)
 						
 						
 						
 						CustomKeywords.'adminSuiteBootstrap.virtualTerminalSetData.saleKeyboard_DataDriven'(row,dataFile)
-						Thread.sleep(2000)
+						WebUI.delay(5)
 						
 						if (WebUI.verifyTextPresent('Transaction Successful', true))
 						{
@@ -154,17 +155,17 @@ def numOfRows, dataFile, nameSheet
 				
 				
 							WebUI.click(findTestObject(path_Receipt + 'button_Continue'))
-							Thread.sleep(2000)
+							WebUI.delay(5)
 				
 							
 							WebUI.click(findTestObject(path_VT + 'a_Search Transactions'))
-							Thread.sleep(2000)
+							WebUI.delay(5)
 				
 							WebUI.setText(findTestObject(path_CCSearch + 'input_Search By_searchValue'),remID)
 							WebUI.click(findTestObject(path_CCSearch + 'option_Authorization'))
-							Thread.sleep(2000)
+							WebUI.delay(5)
 							WebUI.click(findTestObject(path_CCSearch + 'button_Submit'))
-							Thread.sleep(2000)
+							WebUI.delay(5)
 				
 					
 									
@@ -174,7 +175,7 @@ def numOfRows, dataFile, nameSheet
 					
 												
 							WebUI.click(findTestObject(path_SearchResults + 'button_PaymentID'))
-							Thread.sleep(2000)
+							WebUI.delay(5)
 					
 							WebUI.verifyTextPresent('Tender Type', true)
 							WebUI.verifyTextPresent('Credit Card', true)
@@ -184,7 +185,7 @@ def numOfRows, dataFile, nameSheet
 							WebUI.verifyTextPresent('iahmed', true)
 					
 							WebUI.click(findTestObject(path_TranxDetails + 'a_Capture this transaction'))
-							Thread.sleep(2000)
+							WebUI.delay(5)
 					
 							WebUI.verifyTextPresent('Credit Card Capture', true)
 							
@@ -194,12 +195,32 @@ def numOfRows, dataFile, nameSheet
 							
 							
 							WebUI.click(findTestObject(path_TranxDetails + 'button_Submit'))
-							Thread.sleep(2000)
+							WebUI.delay(5)
 							
-							WebUI.verifyTextPresent('Transaction Failed', true)
-							WebUI.verifyTextPresent('Reason: The amount you attempted to capture exceeds the authorized amount. Please lower the amount and try again.', true)
-							WebUI.verifyTextPresent('Pleaseclick hereto continue', true)
+//							WebUI.verifyTextPresent('Transaction Failed', true)
+//							WebUI.verifyTextPresent('Reason: The amount you attempted to capture exceeds the authorized amount. Please lower the amount and try again.', true)
+//							WebUI.verifyTextPresent('Pleaseclick hereto continue', true)
 
+							
+							if (WebUI.verifyTextPresent('Transaction Failed', true))
+								{
+									println "Transaction Successful text is present on the Receipt page for Credit Transaction"
+									
+									WebUI.verifyTextPresent('Reason: The amount you attempted to capture exceeds the authorized amount. Please lower the amount and try again.', true)
+									WebUI.verifyTextPresent('Pleaseclick hereto continue', true)
+									
+									System.out.println('Pass Record Number: ' + row)
+									resText = "Pass"
+									CustomKeywords.'pages.WriteExcel.demoKey'(resText,datText,resColumn,datCloumn,fileLoc,nameSheet,row)
+								}
+								else
+								{
+									println "Transaction Successful text is not present on the Receipt page for Credit Transaction"
+									System.out.println('Fail Record Number: ' + row)
+									resText = "Fail"
+									CustomKeywords.'pages.WriteExcel.demoKey'(resText,datText,resColumn,datCloumn,fileLoc,nameSheet,row)
+								}
+							
 							
 							WebUI.closeBrowser()
 						}

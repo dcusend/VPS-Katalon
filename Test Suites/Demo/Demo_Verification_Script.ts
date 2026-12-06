@@ -347,4 +347,11 @@
       <testCaseId>Test Cases/Production_Verification_Script/VT_Payment_TestCases/VerifyIssueTransactionsPageLinks</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
+   <testCaseLink>
+      <guid>09429adb-f975-4ac9-bead-39a6c310e88d</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Production_Verification_Script/VT_Payment_TestCases/SplitTrueMaxCreditAmount</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
 </TestSuiteEntity>

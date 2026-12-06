@@ -51,6 +51,7 @@ String resText = "Fail"
 String resColumn = "Result"
 String datCloumn = "Date"
 String fileLoc = "C:\\KatalonData\\Bootstrap\\VT-Misc-Data.xlsx"
+String fileLoc = "KatalonData/Bootstrap/VT-Misc-Data.xlsx"
 def numOfrow, dataFile, nameSheet
 
 
@@ -112,7 +113,7 @@ def numOfrow, dataFile, nameSheet
 						
 						def saleKeyboardEntryLink = WebUI.modifyObjectProperty(findTestObject(path_VT + 'a_KeyboardEntry_Sale'),'href','equals',hrefAppID,true)
 						WebUI.click(saleKeyboardEntryLink)
-						Thread.sleep(2000)
+						WebUI.delay(5)
 						
 						//CustomKeywords.'adminSuiteBootstrap.virtualTerminalSetData.saleKeyboard_DataDriven'(row,dataFile)
 						
@@ -155,14 +156,28 @@ def numOfrow, dataFile, nameSheet
 						
 				
 						WebUI.click(findTestObject(path_SaleKB + 'button_Submit'))
-						Thread.sleep(2000)
+						WebUI.delay(5)
 						
+					
+						//WebUI.verifyTextPresent('Transaction Failed', true)
 						
+						if (WebUI.verifyTextPresent('Transaction Failed', true))
+							{
+								println "Transaction Successful text is present on the Receipt page for Credit Transaction"
+								WebUI.verifyTextPresent('Reason: The credit card type you submitted is not supported. Please choose a different card type', true)
 						
+								System.out.println('Pass Record Number: ' + row)
+								resText = "Pass"
+								CustomKeywords.'pages.WriteExcel.demoKey'(resText,datText,resColumn,datCloumn,fileLoc,nameSheet,row)
+							}
+							else
+							{
+								println "Transaction Successful text is not present on the Receipt page for Credit Transaction"
+								System.out.println('Fail Record Number: ' + row)
+								resText = "Fail"
+								CustomKeywords.'pages.WriteExcel.demoKey'(resText,datText,resColumn,datCloumn,fileLoc,nameSheet,row)
+							}
 						
-						
-						WebUI.verifyTextPresent('Transaction Failed', true)
-						WebUI.verifyTextPresent('Reason: The credit card type you submitted is not supported. Please choose a different card type', true)
 						
 						
 					
