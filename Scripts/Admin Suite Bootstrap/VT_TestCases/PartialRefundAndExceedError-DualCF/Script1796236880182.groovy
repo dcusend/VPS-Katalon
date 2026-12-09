@@ -63,6 +63,32 @@ String path = fileLoc
 nameSheet = "DualCF"
 dataFile = ExcelFactory.getExcelDataWithDefaultSheet(path, nameSheet, true)
 
+switch(executionProfile)
+{
+	case "QAProfile":
+			 nameSheet = "DualCF"
+			 dataFile = ExcelFactory.getExcelDataWithDefaultSheet(path, nameSheet, true)
+	break
+	
+	case "QA2Profile":
+			nameSheet = "DualCF"
+			dataFile = ExcelFactory.getExcelDataWithDefaultSheet(path, nameSheet, true)
+	break
+	
+	case "DemoProfile":
+			nameSheet = "DualCFDemo"
+			dataFile = ExcelFactory.getExcelDataWithDefaultSheet(path, nameSheet, true)
+	break
+	
+	case "Production":
+			
+	break
+	
+	case "Upgrade":
+			
+	break
+}
+
 numOfRows = dataFile.getRowNumbers()
 println("Number of Records: " + numOfRows)
 	
@@ -82,16 +108,19 @@ println("Number of Records: " + numOfRows)
 				case "QAProfile":
 						 appName = dataFile.getValue('AppNameQA', row)
 						 appID = dataFile.getValue('AppIDQA', row)
+						 nameSheet = "DualCF"
 				break
 				
 				case "QA2Profile":
 						appName = dataFile.getValue('AppNameQA', row)
 						appID = dataFile.getValue('AppIDQA', row)
+						nameSheet = "DualCF"
 				break
 				
 				case "DemoProfile":
 						appName = dataFile.getValue('AppNameDemo', row)
 						appID = dataFile.getValue('AppIDDemo', row)
+						nameSheet = "DualCFDemo"
 				break
 				
 				case "Production":
@@ -105,7 +134,7 @@ println("Number of Records: " + numOfRows)
 				break
 			}
 			
-			
+			println("App Name: " + appName)
 			
 			String hrefAppID = li_1 + appID + li_2
 			String hrefApp = li_1 + appID + "/"

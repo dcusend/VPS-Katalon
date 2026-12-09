@@ -63,6 +63,33 @@ String path = fileLoc
 nameSheet = "SingleCF"
 dataFile = ExcelFactory.getExcelDataWithDefaultSheet(path, nameSheet, true)
 
+switch(executionProfile)
+{
+	case "QAProfile":
+			 nameSheet = "SingleCF"
+			 dataFile = ExcelFactory.getExcelDataWithDefaultSheet(path, nameSheet, true)
+	break
+	
+	case "QA2Profile":
+			nameSheet = "SingleCF"
+			dataFile = ExcelFactory.getExcelDataWithDefaultSheet(path, nameSheet, true)
+	break
+	
+	case "DemoProfile":
+			nameSheet = "SingleCFDemo"
+			dataFile = ExcelFactory.getExcelDataWithDefaultSheet(path, nameSheet, true)
+	break
+	
+	case "Production":
+			
+	break
+	
+	case "Upgrade":
+			
+	break
+}
+
+
 numOfRows = dataFile.getRowNumbers()
 println("Number of Records: " + numOfRows)
 	
