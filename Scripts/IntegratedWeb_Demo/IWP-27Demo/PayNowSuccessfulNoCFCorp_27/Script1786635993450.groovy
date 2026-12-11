@@ -103,7 +103,7 @@ for (def row = 1; row <= numOfRows; row++)
 						//Click on View Parcel
 						WebUI.click(findTestObject('Object Repository/IWP_Bootstrap/Page_PaymentEntryCC_Bootstrap/input__viewParcelButton'))
 						
-						WebUI.delay(GlobalVariable.shortTimeDelay)
+						WebUI.delay(GlobalVariable.mediumTimeDelay)
 						
 						isRequiredTextPresent = CustomKeywords.'pages.VerifyParcelTextUsingArray.getSetDataArrayParcel'(stringArray)
 						

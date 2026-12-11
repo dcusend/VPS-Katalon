@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>VerifyAmountEmptyFieldCC</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>edb8473b-7d2f-4f30-8f93-a82a6175ad2a</testCaseGuid>
+</TestCaseEntity>

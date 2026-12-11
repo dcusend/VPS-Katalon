@@ -112,12 +112,12 @@ for (def row = 1; row <= numOfRows; row++)
 					// setData for CC Payment Entry Page
 					CustomKeywords.'bwpPagesBootstrap.ccPaymentEntryBootstrapPage.setDataCCMain'(NameID, CardID, EmailPhoneID, AddressID, Amount, UDFID, AppID)
 				
-					WebUI.delay(3)
+					WebUI.delay(GlobalVariable.mediumTimeDelay)
 					WebUI.verifyTextPresent(("Payment Confirmation"), true)
 					
 					CustomKeywords.'bwpPagesBootstrap.paymentConfirmationBootstrapPage.selectButtonConfirm'()
 					
-					WebUI.delay(5)
+					WebUI.delay(GlobalVariable.mediumTimeDelay)
 					WebUI.verifyTextPresent(("Successful Payment Receipt"), true)
 //					WebUI.verifyTextPresent(("Corporate Checking"), true)
 					

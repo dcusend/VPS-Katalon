@@ -84,13 +84,13 @@ for (def row = 1; row <= numOfRows; row++)
 				// setData for CC Payment Entry Page
 					CustomKeywords.'bwpPagesBootstrap.ccPaymentEntryBootstrapPage.setDataCCMain'(NameID, CardID, EmailPhoneID, AddressID, Amount, UDFID, AppID)
 				
-					WebUI.delay(5)
+					WebUI.delay(GlobalVariable.mediumTimeDelay)
 //					WebUI.verifyTextPresent(("Is this information correct"), true)
 					WebUI.verifyTextPresent(("This the CC Custom HTML. This text is to verify that a scroll bar is displayed in the payment application if a large text is entered into this textbox. This text is to verify that a scroll bar is displayed in the payment application if a large text is entered into this textbox. This text is to verify that a scroll bar is displayed in the payment application if a large text is entered into this textbox. This text is to verify that a scroll bar is displayed in the payment application if a large text is entered into this textbox."), true)
 					
 					CustomKeywords.'bwpPagesBootstrap.paymentConfirmationBootstrapPage.selectButtonConfirm'()
 					
-					WebUI.delay(5)
+					WebUI.delay(GlobalVariable.mediumTimeDelay)
 					WebUI.verifyTextPresent(("Successful Payment Receipt"), true)
 					WebUI.verifyTextPresent(("Thank you for your business"), true)
 					WebUI.verifyTextPresent(("Please contact Stein Sperling Vanessa"), true)

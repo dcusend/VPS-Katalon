@@ -6,16 +6,16 @@
    <elementGuidId>4f5775d5-4ed4-4a2c-ab79-b76a487d5f76</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>#checkedAcceptCondition</value>
+         <key>BASIC</key>
+         <value>//*[@type = 'checkbox' and @id = 'checkedAcceptCondition']</value>
       </entry>
       <entry>
          <key>XPATH</key>
          <value>//input[@id='checkedAcceptCondition']</value>
       </entry>
       <entry>
-         <key>BASIC</key>
-         <value>//*[@type = 'checkbox' and @id = 'checkedAcceptCondition' and @tabindex = '1']</value>
+         <key>CSS</key>
+         <value>#checkedAcceptCondition</value>
       </entry>
    </selectorCollection>
    <selectorMethod>BASIC</selectorMethod>
@@ -27,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>82e4c9e1-b061-43ed-8b70-a614b9ab5060</webElementGuid>
+      <webElementGuid>e95a7f5d-cc46-4aec-a9bf-96bff01b32fb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -35,7 +35,7 @@
       <name>type</name>
       <type>Main</type>
       <value>checkbox</value>
-      <webElementGuid>29278ca5-882d-4e88-824e-68da3fcf1489</webElementGuid>
+      <webElementGuid>38feef45-88bd-413f-bb7e-d439721c03e9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -43,7 +43,7 @@
       <name>name</name>
       <type>Main</type>
       <value>checkedAcceptCondition</value>
-      <webElementGuid>92643298-e0bf-498c-9c1d-a899d6b07936</webElementGuid>
+      <webElementGuid>de1d11c8-0746-41b3-bb61-821265380501</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -51,15 +51,15 @@
       <name>id</name>
       <type>Main</type>
       <value>checkedAcceptCondition</value>
-      <webElementGuid>cbe4cfd4-e2ce-4b5a-806c-17f07e7ae8b4</webElementGuid>
+      <webElementGuid>a2a09e60-5f76-4a98-a6e0-d698c5212aba</webElementGuid>
    </webElementProperties>
    <webElementProperties>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>tabindex</name>
       <type>Main</type>
       <value>1</value>
-      <webElementGuid>70d20160-bfc9-4605-8b03-7c397159b8bd</webElementGuid>
+      <webElementGuid>df94f16b-0efd-44cc-800c-bb0aeb26bb14</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -67,15 +67,15 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@id=&quot;checkedAcceptCondition&quot;]</value>
-      <webElementGuid>3e124cd4-4502-4c53-b79d-cf49c6c55d03</webElementGuid>
+      <webElementGuid>413161c1-7e82-4dd1-87f7-ec0bb810a74c</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//input[@id='checkedAcceptCondition']</value>
-      <webElementGuid>12e58f06-bd21-4019-8a5d-59b049f9891c</webElementGuid>
+      <webElementGuid>a147f2da-f739-4c39-acb9-b6d7d026bd2a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -83,7 +83,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//tr[2]/td/input</value>
-      <webElementGuid>d7162400-8c78-48c2-8ddf-fa9049744677</webElementGuid>
+      <webElementGuid>592461a8-8010-4df0-b604-46c94dd54e6c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -91,7 +91,7 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'checkbox' and @name = 'checkedAcceptCondition' and @id = 'checkedAcceptCondition']</value>
-      <webElementGuid>1355b0e0-c1b7-425e-b63f-a4476ea97843</webElementGuid>
+      <webElementGuid>2277cb7d-0448-402a-9876-c4763ab2ee26</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -99,6 +99,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//td[2]/input</value>
-      <webElementGuid>cd18b5c9-b97a-455e-a728-9674558d0854</webElementGuid>
+      <webElementGuid>aff948b4-2936-4de4-b4bc-81adcd154c9c</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

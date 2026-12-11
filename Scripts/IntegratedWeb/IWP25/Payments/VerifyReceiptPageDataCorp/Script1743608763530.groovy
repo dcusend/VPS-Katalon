@@ -89,7 +89,7 @@ def numOfRows, dataFile, nameSheet, dataFileEmulator, isRequiredTextPresent = fa
 					
 					
 					
-					Thread.sleep(6000)
+					WebUI.delay(GlobalVariable.mediumTimeDelay)
 					if (WebUI.verifyTextPresent("Successful Payment Receipt", false))
 						{
 								

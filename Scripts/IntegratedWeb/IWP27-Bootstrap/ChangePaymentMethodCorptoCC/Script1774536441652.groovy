@@ -94,6 +94,7 @@ for (def row = 1; row <= numOfRows; row++)
 					// setData for Corp Payment Entry Page
 					CustomKeywords.'iwpPages.achCorporatePaymentEntryBootstrapPage.setDataACHMain'(NameID, ACHID, EmailPhoneID, AddressID, Amount, UDFID)
 					
+					WebUI.delay(GlobalVariable.mediumTimeDelay)
 					WebUI.verifyTextPresent(("Payment Confirmation"), true)
 					WebUI.verifyTextPresent(("Corporate Checking"), true)
 					

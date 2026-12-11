@@ -129,6 +129,7 @@ for (def row = 1; row <= numOfRows; row++)
 				WebUI.click(findTestObject('Object Repository/Page_ManagePaymentPlan_Autopay/btn_modify'))
 				WebUI.click(findTestObject('Object Repository/IWP_Bootstrap/Page_EditPaymentPlan_Autopay/btn_savechanges'))
 				
+				WebUI.delay(GlobalVariable.mediumTimeDelay)
 				if (WebUI.verifyTextPresent("Edits to your payment plan were completed successfully", false)) {
 					
 					WebUI.verifyTextPresent(('Manage Payment Plan'), false)

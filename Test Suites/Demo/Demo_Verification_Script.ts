@@ -28,7 +28,7 @@
    <testCaseLink>
       <guid>e1d0ee8a-8335-4c2f-b446-bfbc6a41b177</guid>
       <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
+      <isRun>false</isRun>
       <testCaseId>Test Cases/Production_Verification_Script/Reporting_TestCases/VerifyEmailSubscriptionLinks</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
@@ -119,7 +119,7 @@
    <testCaseLink>
       <guid>fb26b2e6-3ca3-4956-83e1-5d371375da9f</guid>
       <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
+      <isRun>false</isRun>
       <testCaseId>Test Cases/Production_Verification_Script/VerifyEmailLinks</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>

@@ -132,7 +132,7 @@ for (def row = 1; row <= numOfRows; row++)
 					
 					CustomKeywords.'bwpPagesBootstrap.paymentConfirmationBootstrapPage.selectButtonConfirm'()
 					
-					WebUI.delay(GlobalVariable.shortTimeDelay)
+					WebUI.delay(GlobalVariable.mediumTimeDelay)
 
 					WebUI.verifyTextPresent(("Debit"), true)
 					WebUI.verifyTextPresent(("Personal Checking"), true)

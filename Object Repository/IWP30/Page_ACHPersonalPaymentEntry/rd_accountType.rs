@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>BASIC</key>
-         <value>/html/body/div[2]/div[3]/form[1]/table/tbody/tr[15]/td[3]/input[1][count(. | //*[@type = 'radio' and @value = '1' and @tabindex = '1']) = count(//*[@type = 'radio' and @value = '1' and @tabindex = '1'])]</value>
+         <value>//*[@type = 'radio' and @name = 'accountType' and @value = '1']</value>
       </entry>
    </selectorCollection>
    <selectorMethod>BASIC</selectorMethod>
@@ -19,7 +19,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>2c84809e-eec2-4398-a2fe-74101076f64a</webElementGuid>
+      <webElementGuid>d0434622-bbe2-403c-ba4e-bb70207491e3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -27,15 +27,15 @@
       <name>type</name>
       <type>Main</type>
       <value>radio</value>
-      <webElementGuid>2370144b-fc9c-48ff-970a-23683af052f5</webElementGuid>
+      <webElementGuid>c044d5b5-a2cb-43b2-8d6a-73c7b6041757</webElementGuid>
    </webElementProperties>
    <webElementProperties>
-      <isSelected>false</isSelected>
+      <isSelected>true</isSelected>
       <matchCondition>equals</matchCondition>
       <name>name</name>
       <type>Main</type>
       <value>accountType</value>
-      <webElementGuid>aac8eade-3d1f-4b97-b5ef-3756798f0429</webElementGuid>
+      <webElementGuid>6ef95476-36ef-4d04-bc96-7212d49a705e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -43,7 +43,7 @@
       <name>alt</name>
       <type>Main</type>
       <value>Type of Account</value>
-      <webElementGuid>747dddb2-e278-4c61-9923-e3902b90cda8</webElementGuid>
+      <webElementGuid>ba90c507-d0f0-40b5-81d7-59545927c942</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -51,31 +51,31 @@
       <name>value</name>
       <type>Main</type>
       <value>1</value>
-      <webElementGuid>581ad994-3a73-43d1-ba12-771186790303</webElementGuid>
+      <webElementGuid>d11e4097-02f1-4cf4-8ec1-f72bc149aede</webElementGuid>
    </webElementProperties>
    <webElementProperties>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>tabindex</name>
       <type>Main</type>
       <value>1</value>
-      <webElementGuid>54d7172c-8176-4525-9284-1f5651e26a62</webElementGuid>
+      <webElementGuid>45db2264-40dc-4e4d-ac9c-446d843b9c23</webElementGuid>
    </webElementProperties>
    <webElementProperties>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
       <value>/html/body/div[2]/div[3]/form[1]/table/tbody/tr[15]/td[3]/input[1]</value>
-      <webElementGuid>8c93a7db-b496-40d3-996e-85c1fdc8227b</webElementGuid>
+      <webElementGuid>7e841bab-0ba7-42e5-9b12-2105b840aa05</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
-      <isSelected>true</isSelected>
+      <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//input[@name='accountType']</value>
-      <webElementGuid>59acffa5-6f86-4441-a2bc-2a2e53be0c42</webElementGuid>
+      <webElementGuid>307697f7-21f7-48b0-b842-ebb12e259c2c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -83,6 +83,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//tr[20]/td[3]/input</value>
-      <webElementGuid>ff5963df-0767-4cec-a1e3-fbd20c16fd77</webElementGuid>
+      <webElementGuid>729f3a2d-434a-46e2-b137-a25d0484f460</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>PayNowEditSingleParcelCC</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9063e0c1-b040-4ded-adaa-13560ee0e01b</testCaseGuid>
+</TestCaseEntity>

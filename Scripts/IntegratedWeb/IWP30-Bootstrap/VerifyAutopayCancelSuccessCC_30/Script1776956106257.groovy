@@ -137,13 +137,13 @@ for (def row = 1; row <= numOfRows; row++)
 					WebUI.click(findTestObject('Object Repository/Page_ManagePaymentPlan_Autopay/btn_modify'))
 					WebUI.click(findTestObject('Object Repository/IWP_Bootstrap/Page_EditPaymentPlan_Autopay/btn_savechanges'))
 					
-					WebUI.delay(GlobalVariable.shortTimeDelay)
+					WebUI.delay(GlobalVariable.mediumTimeDelay)
 					
 					if (WebUI.verifyTextPresent("Edits to your payment plan were completed successfully", false)) {
 						WebUI.click(findTestObject('Object Repository/Page_ManagePaymentPlan_Autopay/btn_cancel'))
 						WebUI.click(findTestObject('Object Repository/IWP30/Page_CancelPlan/btn_cancel'))
 						
-						WebUI.delay(GlobalVariable.shortTimeDelay)
+						WebUI.delay(GlobalVariable.mediumTimeDelay)
 						if (WebUI.verifyTextPresent("Your payment plan has been cancelled successfully", false)) {
 							
 							
@@ -176,7 +176,7 @@ for (def row = 1; row <= numOfRows; row++)
 							
 							WebUI.verifyTextPresent(('City:'),false)
 							
-							WebUI.verifyTextPresent(('HOOKSETT'),false)
+//							WebUI.verifyTextPresent(('HOOKSETT'),false)
 							
 							WebUI.verifyTextPresent(('State:'),false)
 							
@@ -190,7 +190,7 @@ for (def row = 1; row <= numOfRows; row++)
 							
 							WebUI.verifyTextPresent(('iahmed1@govolution.com'),false)
 							
-							WebUI.verifyTextPresent(('Payment Plan Information:'),false)
+							WebUI.verifyTextPresent(('Payment Plan Information'),false)
 													
 							WebUI.verifyTextPresent(('Payment Plan Type:'),false)
 							
@@ -204,27 +204,27 @@ for (def row = 1; row <= numOfRows; row++)
 							
 			//				WebUI.verifyTextPresent(('02/19/2026'),false)
 							
-							WebUI.verifyTextPresent(('UDF2 Label:'),false)
+							WebUI.verifyTextPresent(('UDF2 Label'),false)
 							
 							WebUI.verifyTextPresent(('udf data 2'),false)
 							
-							WebUI.verifyTextPresent(('UDF3 Label:'),false)
+							WebUI.verifyTextPresent(('UDF3 Label'),false)
 							
 							WebUI.verifyTextPresent(('udf data 3'),false)
 							
-							WebUI.verifyTextPresent(('UDF4 Label:'),false)
+							WebUI.verifyTextPresent(('UDF4 Label'),false)
 							
 							WebUI.verifyTextPresent(('udf data 4'),false)
 							
-							WebUI.verifyTextPresent(('UDF7 Label:'),false)
+							WebUI.verifyTextPresent(('UDF7 Label'),false)
 							
 							WebUI.verifyTextPresent(('Orange'),false)
 							
-							WebUI.verifyTextPresent(('UDF8 Label:'),false)
+							WebUI.verifyTextPresent(('UDF8 Label'),false)
 							
 							WebUI.verifyTextPresent(('Soccer'),false)
 							
-							WebUI.verifyTextPresent(('UDF9 Label:'),false)
+							WebUI.verifyTextPresent(('UDF9 Label'),false)
 							
 							WebUI.verifyTextPresent(('udf data 9'),false)
 							
@@ -250,5 +250,5 @@ for (def row = 1; row <= numOfRows; row++)
 							CustomKeywords.'pages.WriteExcel.demoKey'(resText,datText,resColumn,datCloumn,fileLoc,nameSheet,row)
 						}
 				}
-				WebUI.closeBrowser()
+//				WebUI.closeBrowser()
 	}

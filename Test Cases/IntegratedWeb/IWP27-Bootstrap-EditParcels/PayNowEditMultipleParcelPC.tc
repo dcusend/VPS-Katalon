@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>PayNowEditMultipleParcelPC</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2eadfa4e-70d7-4b01-961a-8317a65989f3</testCaseGuid>
+</TestCaseEntity>

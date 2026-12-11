@@ -87,7 +87,7 @@ def numOfRows, dataFile, nameSheet, dataFileEmulator, isRequiredTextPresent = fa
 					WebUI.click(findTestObject('Object Repository/IWP30/Page_Confirmation/ConfirmAndSubmitACHButton'))
 					
 							
-					WebUI.delay(5)
+					WebUI.delay(GlobalVariable.mediumTimeDelay)
 					if (WebUI.verifyTextPresent("Successful Payment Receipt", false))
 						{
 							println "Successful Payment Receipt text is present on the Receipt page"

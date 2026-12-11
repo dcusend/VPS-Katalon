@@ -94,7 +94,7 @@ for (def row = 1; row <= numOfRows; row++)
 				
 					WebUI.click(findTestObject('Object Repository/IWP_Bootstrap/Page_SelectPaymentMethod_Bootstrap/input_ViewScheduledPayments'))
 				
-					
+					WebUI.delay(GlobalVariable.mediumTimeDelay)
 				if (WebUI.verifyTextPresent("View Scheduled Payments", false)) {
 							WebUI.click(findTestObject('Object Repository/IWP_Bootstrap/Page_ScheduledPayments_Bootstrap/a_Cancel'))
 							

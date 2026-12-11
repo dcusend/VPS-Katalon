@@ -85,7 +85,7 @@ for (def row = 1; row <= numOfRows; row++)
 					
 					CustomKeywords.'bwpPagesBootstrap.paymentConfirmationBootstrapPage.selectButtonConfirm'()
 			
-					WebUI.delay(5)
+					WebUI.delay(GlobalVariable.mediumTimeDelay)
 					WebUI.verifyTextPresent(("Successful Payment Receipt"), true)
 					WebUI.verifyTextPresent(("1003"), true)
 

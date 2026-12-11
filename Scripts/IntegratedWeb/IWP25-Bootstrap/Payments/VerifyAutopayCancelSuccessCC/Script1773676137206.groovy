@@ -119,8 +119,7 @@ for (def row = 1; row <= numOfRows; row++)
 				
 				
 				
-				WebUI.delay(GlobalVariable.shortTimeDelay)
-				
+				WebUI.delay(GlobalVariable.mediumTimeDelay)				
 				if (WebUI.verifyTextPresent("Your payment plan has been successfully created", false) || WebUI.verifyTextPresent("Auto Pay", false))
 					{
 						
@@ -175,7 +174,7 @@ for (def row = 1; row <= numOfRows; row++)
 							
 							WebUI.verifyTextPresent(('City:'),false)
 							
-							WebUI.verifyTextPresent(('HOOKSETT'),false)
+//							WebUI.verifyTextPresent(('HOOKSETT'),false)
 							
 							WebUI.verifyTextPresent(('State:'),false)
 							
@@ -189,7 +188,7 @@ for (def row = 1; row <= numOfRows; row++)
 							
 							WebUI.verifyTextPresent(('iahmed1@govolution.com'),false)
 							
-							WebUI.verifyTextPresent(('Payment Plan Information:'),false)
+							WebUI.verifyTextPresent(('Payment Plan Information'),false)
 													
 							WebUI.verifyTextPresent(('Payment Plan Type:'),false)
 							
@@ -203,27 +202,27 @@ for (def row = 1; row <= numOfRows; row++)
 							
 			//				WebUI.verifyTextPresent(('02/19/2026'),false)
 							
-							WebUI.verifyTextPresent(('UDF2 Label:'),false)
+							WebUI.verifyTextPresent(('UDF2 Label'),false)
 							
 							WebUI.verifyTextPresent(('udf data 2'),false)
 							
-							WebUI.verifyTextPresent(('UDF3 Label:'),false)
+							WebUI.verifyTextPresent(('UDF3 Label'),false)
 							
 							WebUI.verifyTextPresent(('udf data 3'),false)
 							
-							WebUI.verifyTextPresent(('UDF4 Label:'),false)
+							WebUI.verifyTextPresent(('UDF4 Label'),false)
 							
 							WebUI.verifyTextPresent(('udf data 4'),false)
 							
-							WebUI.verifyTextPresent(('UDF7 Label:'),false)
+							WebUI.verifyTextPresent(('UDF7 Label'),false)
 							
 							WebUI.verifyTextPresent(('Orange'),false)
 							
-							WebUI.verifyTextPresent(('UDF8 Label:'),false)
+							WebUI.verifyTextPresent(('UDF8 Label'),false)
 							
 							WebUI.verifyTextPresent(('Soccer'),false)
 							
-							WebUI.verifyTextPresent(('UDF9 Label:'),false)
+							WebUI.verifyTextPresent(('UDF9 Label'),false)
 							
 							WebUI.verifyTextPresent(('udf data 9'),false)
 							

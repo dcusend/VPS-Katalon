@@ -12,1109 +12,633 @@
    <rerunImmediately>true</rerunImmediately>
    <testSuiteGuid>9f86aa0f-55bb-440b-b06b-a43a2cf852da</testSuiteGuid>
    <testCaseLink>
-      <guid>c9380f62-b15f-4b9a-b724-6ce3720b1e06</guid>
+      <guid>f76e50b2-af6c-49d7-b2bd-61043592b8ea</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Errors/ACMismatchCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>7e75372f-bcb3-42c9-af9c-ce563b2d0b01</guid>
+      <guid>786e88a5-b088-4de6-b23c-70865e514fa1</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Errors/ACMismatchPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>ef9d1d2e-630d-43c3-b2d6-7da0b81a106d</guid>
+      <guid>1fec37de-f880-4d66-aa46-0bd50d875d71</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Errors/CardExpiredError</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>a5305700-34b2-45e1-bace-143787248cdc</guid>
+      <guid>447ea8a6-6447-44db-a0cf-1449a6ea3b18</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Errors/CardNotAcceptedError</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>cb76dada-671a-4b05-8c92-33bb1fa7f2a9</guid>
+      <guid>ef9b6c48-9d28-432a-9ab7-e50730de954f</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Errors/MaxAmountErrorCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>0c9f5767-b2fd-4ac7-b940-dadad833d51a</guid>
+      <guid>093b2108-8bf8-4970-a5e7-8d3b94fbbaf6</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Errors/MaxAmountErrorCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>7865c943-23c0-48f4-81ea-966fe5db6456</guid>
+      <guid>1798dcdc-b18a-4018-969c-bdc7010184e1</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Errors/MaxAmountErrorPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>7893f9da-9756-4ed4-8556-3a2059e0612b</guid>
+      <guid>40b6858d-e411-4c6b-b487-b675fd8336bf</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Errors/MaxAmountErrorPS</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>14e567d7-6e29-48d5-8ca3-dd869cbd137a</guid>
+      <guid>71be9bed-5ab4-48f5-81cc-87d5072b9e3e</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Errors/MinAmountErrorCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>69c15e40-72cb-4b35-a00f-1035f45f33fc</guid>
+      <guid>0235de1b-786f-44ed-894c-2dd72fcacdfd</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Errors/MinAmountErrorCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>6eb2ea60-4963-478a-9945-851843741f8b</guid>
+      <guid>0bae4377-e4d1-48d2-9fcb-fb892eeca45a</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Errors/MinAmountErrorPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>68a0ddf0-7b7b-47fe-9dc4-39f2eb96634e</guid>
+      <guid>b1be60ef-1f85-4fe4-9e59-9af706a17373</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Errors/MinAmountErrorPS</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>7a36c7a8-061a-4e49-a4ae-0736be5b6f05</guid>
+      <guid>7aeb6101-9df3-4fbb-ae8e-9fccbf350738</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Errors/VerifyUDF9dropdownError</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>9249e4c5-ac85-496f-b745-85f0009fa3f3</guid>
+      <guid>8ab4e9a7-6f8b-4722-a198-89c5897ab820</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/ChangePaymentMethodCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>40e64f79-c4a7-4b6a-a9e8-74d99b533a34</guid>
+      <guid>6d12ab51-df87-48c4-ade2-d6e55efdc699</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/ChangePaymentMethodCCtoCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>82143c7d-81af-468e-8f88-16a69a971e2c</guid>
+      <guid>9c09fb8c-4dc5-4a70-9781-4e153ed54659</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/ChangePaymentMethodCCtoPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>e48561cb-6b09-42a9-99f3-af10b220a4b6</guid>
+      <guid>c43797e8-fe34-4bc4-9784-089f2467fd1b</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/ChangePaymentMethodCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>ccfa5a05-062c-4d17-9d36-0d32d7d5a32c</guid>
+      <guid>40925245-1c7c-4b73-a9f2-84cbf4df2846</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/ChangePaymentMethodCorptoCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>572a0ba2-4992-4e8c-8f86-6eb6e9af9533</guid>
+      <guid>21b3873f-1535-43a8-8ed7-071ac2bed28f</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/ChangePaymentMethodPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>29491b26-5791-4f1b-82ba-567633c7b494</guid>
+      <guid>522462b3-ec36-483e-a8e8-d60494dc3620</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/ChangePaymentMethodPCtoCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>c174332e-ee1d-4e8c-8ce5-fe3aee9701f6</guid>
+      <guid>fa2e0d43-0642-4819-beb6-4831af869cbc</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFAboveCeilingCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>a8d3292c-2679-4df2-8e8a-bc018228a040</guid>
+      <guid>42764539-1d9a-48cc-a1e0-910e0255c217</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFAboveCeilingCorpACH</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>f3a040bd-cb41-4d9c-a2a7-226a8a775eae</guid>
+      <guid>357977c9-1d53-4a2e-8043-5a8330b2db85</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFAboveCeilingPCACH</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>ebd32721-3cfd-4b2a-8e18-f4545fd00878</guid>
+      <guid>cc28a432-ff71-4340-abf6-32a7bf62ebed</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFAboveCeilingPSACH</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>cfdcb0ce-d434-49e9-a5af-6cbec56170e7</guid>
+      <guid>116aa9e9-047e-4e4c-839b-f0e13d57a427</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFFlatCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>5578a9d5-9450-4fdb-bef1-7772b1dfe598</guid>
+      <guid>347c2602-481b-4a98-8ef8-791346291549</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFFlatCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>fa64cfe6-5846-40fc-a51a-079a41185b69</guid>
+      <guid>4ccc7522-7982-4d6f-983d-80487e233fbd</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFFlatPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>49f32947-ed7c-4bc0-8021-f88016dd9879</guid>
+      <guid>13711787-ffab-4be1-acd6-c8bf1fc3d4fd</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFFlatPS</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>2f20bba6-88ae-4b17-9baa-a2bc11e9a53d</guid>
+      <guid>f1df4e71-7dd3-43cf-932f-750382455ee6</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFPercentageCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>5100d109-c40c-4420-91b0-60e6e4728988</guid>
+      <guid>d38b9f12-0d32-4af6-bafb-be5f1a88a1b8</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFPercentageCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>b9ca6310-aa06-4272-b869-e013125125db</guid>
+      <guid>d537596a-8068-49c0-aa26-ae439a6c341e</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFPercentagePC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>c30a09d8-efa3-48a8-99f3-f96e97970aee</guid>
+      <guid>1c577d9e-1176-4c40-92f9-a521cb32bf40</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFPercentagePS</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>fc3fc7c2-70f0-4d5a-8425-03bb30a21610</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/NoModifyAmountCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>74e92d2b-5158-415e-bcb2-7b0da98023a4</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/NoModifyAmountCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>80f1e0f4-d658-40da-8df9-cd3ece7d1ca5</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/NoModifyAmountPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>6687f0bb-f02e-47e0-9eb1-aa600899e57e</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/NoModifyAmountPS</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>5cfc52b0-1f59-4d64-a66f-ce9e2faa1f49</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFAboveCeilingCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>41d93636-75c9-4fb4-9ff8-f23ca8ba7da8</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFAboveCeilingCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>b6ac1c6e-ec7f-4fbf-928a-2fbfad3b5294</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFAboveCeilingPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>e1eb502b-4437-4b54-8d9b-4a3dc22bc93b</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFAboveCeilingPS</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>9e0b28a0-2e5f-46ab-87dd-932ebbc99e4e</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFFlatCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>fa7d395b-08f4-4be3-a57e-88bdfe03b7df</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFFlatCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>7a6c062f-d375-4d74-abc0-2df45114c7ff</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFFlatPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>822206a2-a253-4c05-af4d-15905fa818a9</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFFlatPS</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>7248656e-1a9e-43cd-8d20-8c629158dd4f</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFPercentageCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>e105d066-c8ed-4070-840b-eb00c49e9be9</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFPercentageCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>7deb439a-54ab-440d-ae4f-1f96d1328f0b</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFPercentagePC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>db79caed-91f0-406e-a716-596d1f1e1c22</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFPercentagePS</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>62d60e5c-ca47-43e8-ab76-b937f54f7126</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCCDCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>80ab31a7-f215-47f8-ba65-c7c4f6eb0aa3</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCCNoCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>1fc4b844-05ed-44a6-890a-5eb4bcd25b07</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCCNoCFOnly</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>5f75992d-bc30-4e7e-a6d1-eee30452fa4d</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCCNoCFReqFieldsOnly</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>b5e4e7dd-8511-40b8-a0e4-aab7a9f084f9</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCCSCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>7b2b97f5-77c1-4973-a011-c3a6f7fd6869</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCorpDCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>9eed4b7f-3794-483b-ad90-f1db8de5bb58</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCorpNoCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>f56c3dc5-6391-4eca-a1ad-51727691fac0</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCorpNoCFOnly</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>bc3c033a-dc56-4b45-8789-4a470605681a</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCorpReqFieldsOnly</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>59339878-0334-41d1-b91c-f8c17ec68b2e</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCorpSCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>f77d16ae-4a9c-4b0a-bfec-83afc4a1245e</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPCDCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>652ddb28-b768-44d9-8fb1-ca7549390ae3</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPCNoCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>671f2730-a725-43b2-8661-b021e7077490</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPCNoCFOnly</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>f2aa75b1-ef89-4627-a90e-545f0e1997f9</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPCNoCFReqFieldsOnly</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>a049cdaa-3b31-47e4-8f46-351c04521bcb</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPCSCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>798401ad-fd25-4e30-a86a-a0a3feb4ae27</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPSDCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>0dca9247-8233-4780-8add-5be32f060137</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPSNoCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>9fd4fbb5-41b2-4ba9-8e02-808ec2a156ce</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPSNoCFOnly</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>0d0ca5bb-687b-469b-8b5f-0a889c5742e2</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPSNoCFReqFieldsOnly</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>eb2f9560-b4a6-4b1b-9c4b-1f75d256d6d2</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPSSCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>a65586a9-f935-4dd7-9802-8fc1cdcc09dc</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Errors/ACMismatchCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>e737d600-39c1-4591-b661-021ddea0a4ed</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Errors/ACMismatchPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>0a426c0c-471a-4388-ae65-7d584f55d212</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Errors/CardExpiredError</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>9201a0ab-bb10-4cbd-b095-98dd16904411</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Errors/CardNotAcceptedError</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>91ab6129-8ce7-452b-aeb9-b4d472915310</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Errors/MaxAmountErrorCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>3e6f9160-a63c-4581-9698-1a9df00176c2</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Errors/MaxAmountErrorCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>479dcec4-82b7-4014-814f-4247bef00ab2</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Errors/MaxAmountErrorPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>d3859bba-add3-442a-ac7a-0c10ba3729e7</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Errors/MaxAmountErrorPS</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>c2ed5404-9d51-41f8-afcc-aecdc6c19c0b</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Errors/MinAmountErrorCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>8bffe343-c06f-44d6-b3ca-3445a3cdf6b9</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Errors/MinAmountErrorCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>f915d24a-0dcc-44ce-a49c-535ff8d1f563</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Errors/MinAmountErrorPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>b6b532c2-4af1-4a15-b168-d24d1894597d</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Errors/MinAmountErrorPS</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>bc92f9f7-90e5-495e-a90c-7e2bf68e1c12</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Errors/VerifyUDF9dropdownError</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>f2156afb-b62a-41a6-87bc-2370c03ad93c</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/ChangePaymentMethodCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>ed950599-0057-4baa-b9a4-6333b1a10aac</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/ChangePaymentMethodCCtoCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>8b1b9919-d98e-447d-85db-4b089daed2ab</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/ChangePaymentMethodCCtoPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>2b84edc9-6dfd-48af-b851-6349a1074bf2</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/ChangePaymentMethodCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>44ef8b08-2d5b-4d69-86e9-a190bc46af85</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/ChangePaymentMethodCorptoCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>5ef96593-6569-40d2-ab39-7f18c76199d6</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/ChangePaymentMethodPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>96bb947f-9fa2-4c00-98db-d163e7597e15</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/ChangePaymentMethodPCtoCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>576129ea-1316-4c69-8a14-cebcce818108</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFAboveCeilingCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>6569f171-6b80-4e48-ac5a-c3c2f25d6ba7</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFAboveCeilingCorpACH</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>779f4bb6-9f9d-413f-8ffd-3cf70e89cae9</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFAboveCeilingPCACH</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>08d32a9a-1df3-43a3-aa33-830b2d4b7da7</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFAboveCeilingPSACH</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>40376835-9e1e-407b-84ed-995083c35993</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFFlatCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>c1c768d8-924d-426e-8951-4c3a3247686f</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFFlatCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>0ccc9732-df39-4d93-b049-d4a51f52bfce</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFFlatPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>2108adfb-4135-4bb6-bf5b-0548ca9225f3</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFFlatPS</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>a8770bd1-8b39-4c44-a76b-3ff34a32bdbb</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFPercentageCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>a3ad1960-ef30-40a9-b53d-2dbd9f790af1</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFPercentageCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>d3c883e3-9541-4758-9796-872ff61f330d</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFPercentagePC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>8ef1ff05-c2b7-4186-939a-00d23c12f896</guid>
-      <isReuseDriver>false</isReuseDriver>
-      <isRun>true</isRun>
-      <testCaseId>Test Cases/BWP-Bootstrap/Payments/DualCFPercentagePS</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
-   </testCaseLink>
-   <testCaseLink>
-      <guid>14ec56bd-3ff2-4a86-ab82-7397aea3a688</guid>
+      <guid>0e936658-47de-4525-9340-3573cc8e0f9b</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/MissingReqFieldsCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>a93b4393-077b-4868-b836-7fa1d755e658</guid>
+      <guid>7262a8a8-04ff-47be-95c8-7de65e92bc4b</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/MissingReqFieldsCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>f7ceff87-37d9-4d4e-afb0-506f06876e7a</guid>
+      <guid>aa9dfdc9-9ee1-445f-9cd0-f17e3e2f0945</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/MissingReqFieldsPersonalACH</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>9dd3a94d-16b5-49dc-943a-d6dd2cb7f462</guid>
+      <guid>4142817c-eff4-40be-90da-e12ff0c514c3</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/ModifyAmountField</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>58a157bb-24ea-4bb6-b522-502ddeaf5f41</guid>
+      <guid>4c9bb234-e7ad-46ec-956e-3a1df2fbd78b</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/ModifyPaymentsCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>e4795b5d-ebb6-4132-8029-b821372b358a</guid>
+      <guid>a358893e-48d3-46d6-abfd-5bc386277b00</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/ModifyPaymentsCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>5e8ecf35-2778-4d64-b580-3546884267ed</guid>
+      <guid>760cfcf2-bdc2-49bb-9d7c-30ce265dbd6a</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/ModifyPaymentsPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>5cb45bcf-4bf9-4cf5-9ae7-d7348369b53e</guid>
+      <guid>32147f30-ea52-4ed4-ac1e-c1496b66be58</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/NoModifyAmountCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>2220135b-f1c1-4ece-a521-f81811e956c6</guid>
+      <guid>1a0eacf0-a698-402b-ba65-b0b701fb4527</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/NoModifyAmountCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>6ab13e59-8e59-45db-8e1e-ee04b23deea1</guid>
+      <guid>192bcd19-1d6a-4225-8b3c-2f7b5d3c0834</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/NoModifyAmountPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>52c85b31-3428-4f94-8054-04696d6396c1</guid>
+      <guid>eb9b5b72-fd28-4b11-8d79-0486c74eeafe</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/NoModifyAmountPS</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>0dccfb60-1873-402d-8ea5-c86d44d4f438</guid>
+      <guid>3a973b05-c47f-4b0b-9bbc-679e5ec9030f</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFAboveCeilingCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>8fbcd36a-ac20-449a-bae1-db7795a6ffe2</guid>
+      <guid>192f5347-4944-404a-9a49-3fd6c6058260</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFAboveCeilingCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>590513a0-c9d7-4b8a-93d6-f9c93b086d57</guid>
+      <guid>e933dc58-b750-4434-b0d6-53c7d9e582d9</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFAboveCeilingPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>bce11d14-18d7-47e3-8246-2dff985ebace</guid>
+      <guid>8ff7a154-783e-4396-ad5e-1daeb90f0a6b</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFAboveCeilingPS</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>b235f366-ee76-4933-9d82-826de1d652cc</guid>
+      <guid>a02ff8db-dd96-49b6-8546-df3621ae94ba</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFFlatCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>30670859-7d06-4160-bb2f-3515ba2ba664</guid>
+      <guid>14371a9e-39c7-4586-85d1-7cd6468d3d0e</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFFlatCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>37ba2dfe-4cdf-48cb-84e4-b96669e80156</guid>
+      <guid>8f36f80e-4241-4ce7-a64a-f7db1eeaba55</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFFlatPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>a0d3603d-0ad1-436c-8c5c-9869b216e575</guid>
+      <guid>8c272051-81c9-4bab-ba2b-ff24b11bae2a</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFFlatPS</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>e7c8f72c-e180-4ffe-8a8a-eceb9a2f1b15</guid>
+      <guid>3974fb77-4523-4d89-b9cd-f111acdc5a8a</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFPercentageCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>6c6695b9-fc0f-492f-abff-a31aeefcf174</guid>
+      <guid>902479dc-08f0-4dcb-8c6e-e61b995d7549</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFPercentageCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>4568d2d4-625c-4607-9821-fbc9659a85d1</guid>
+      <guid>62c370df-89ca-40a8-b6dd-e810dc03585d</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFPercentagePC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>aed59d81-920c-429f-8ab6-21c76e054f4a</guid>
+      <guid>85ea8f9c-0b06-4818-9cdd-181936a1c8e4</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SingleCFPercentagePS</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>5c9cd133-d5b2-457c-9b23-6347ac3c924b</guid>
+      <guid>5e6d5bce-bb9b-4b0c-9d09-f76d428aafa1</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCCDCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>38298f16-b96e-4413-9e6c-3cb777f1a5d4</guid>
+      <guid>01dbecb4-5864-4cf5-983e-594ce7e0b37b</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCCNoCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>0be30ee2-3047-4662-bcfa-49d1ac327182</guid>
+      <guid>5dccf0b2-35dd-438d-a318-7b410935eaf8</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCCNoCFOnly</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>79ed2b7f-3514-4bb3-8c9d-640c496c4a6c</guid>
+      <guid>702cb8e7-1c2d-486d-a4d4-4ce18c2e1ef7</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCCNoCFReqFieldsOnly</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>6a4d64ea-484d-4084-9fc5-3390b9d4fda8</guid>
+      <guid>3a94b9de-f301-4f39-b5c6-3ca803ed9aad</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCCSCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>9110a24c-c224-4d4e-95de-61185987eee0</guid>
+      <guid>b93d0039-c23b-4920-a619-69e9ce91223a</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCorpDCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>cfcea648-fd7d-4691-8bc7-7d50dba1e00c</guid>
+      <guid>4d89ab80-c5ee-4a7d-8449-d9833e619dd3</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCorpNoCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>f46cdfc9-ea93-405e-9916-b180c8dab1eb</guid>
+      <guid>4bacfaac-4873-42dd-8fe5-970b15e9bf7d</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCorpNoCFOnly</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>da33e256-843d-45cc-8157-23f4235e0517</guid>
+      <guid>ba7ecaca-d2d9-4848-83ba-26694810d2f5</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCorpReqFieldsOnly</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>dd9bc00f-2faf-43d3-b3f8-30a9d83e78c5</guid>
+      <guid>531d881a-89a5-4e66-a7e5-09121d82eec4</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentCorpSCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>5c2cce8d-382c-4410-8c6f-3a5c6fb2552f</guid>
+      <guid>6ab88162-eaec-44c5-9d7a-e47438d3531d</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPCDCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>667abb59-c7ae-482e-ae6b-7ce052714dcc</guid>
+      <guid>54ca5655-9b8b-4ac8-8a4a-3ca0dba322ff</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPCNoCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>3af059d2-1403-4dc8-a731-efb867eb8bba</guid>
+      <guid>d6947950-6c5a-4cc4-a499-8cc06f0e73e7</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPCNoCFOnly</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>df872302-4692-49ec-aaf6-6d999b940f26</guid>
+      <guid>2b717191-0050-402a-9d25-7f3a65e75848</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPCNoCFReqFieldsOnly</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>f163f7dd-676d-4730-bb0c-e50c0a7fa268</guid>
+      <guid>d55e3fe0-8452-418b-b0dd-a20ad3194d0a</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPCSCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>4b7ffa17-b2ea-4a09-8d32-bba383a22357</guid>
+      <guid>0609eed8-859e-4c1a-94ba-c0a5bd3785fc</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPSDCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>57b941c2-b6b6-4725-bfd6-ad768875f627</guid>
+      <guid>2645ac27-5d85-4f4c-a323-ea61f5b99cf8</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPSNoCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>007cee3b-fab9-4344-b9e0-6be51baf7760</guid>
+      <guid>4fd822e1-4b0c-4550-8ea4-27f41b7b5fbd</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPSNoCFOnly</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>0aee2398-3b55-4aee-894a-271f932794c7</guid>
+      <guid>1ed807ba-78c0-4a05-8b9c-618a10c9cdfa</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPSNoCFReqFieldsOnly</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>0193125d-aaa1-4a45-8d77-51008ee5ced3</guid>
+      <guid>5a19206d-b058-4196-8f2c-5bfde76300e9</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/SuccessfulPaymentPSSCF</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>3c3ca8c4-ce8a-4be0-b376-9b868191cc33</guid>
+      <guid>8995d8c0-738e-4e21-b4b3-4400ecf8ea5e</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/VerifyAccountNumberClears</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>f5daa16a-9eb2-443c-9107-568c2f821e28</guid>
+      <guid>f2bb943a-4d1d-40da-972b-d393fb4e2959</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/VerifyAccountNumberClearsPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>489b2d29-a20b-4568-a349-322d07ef193a</guid>
+      <guid>201aea91-9645-493d-81c6-1b6f7f38b42d</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/VerifyCardNumberClears</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>ccfec83d-7ac4-46bd-b0a5-8bfc4ad500d3</guid>
+      <guid>73277f41-1b08-45a8-aff9-f1765151ce80</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/VerifyCountryDropdownCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>5e5dec02-103b-4129-87b9-0bd681d97600</guid>
+      <guid>f47aca4f-d75e-450e-aee3-f9f3a53ac494</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/VerifyCountryDropdownCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>8ea08947-f62d-4856-935e-025d4853630d</guid>
+      <guid>bf5c5530-ae2c-4886-8d3b-0452aee2c76d</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/VerifyCountryDropdownPersonalACH</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>33a0ca6b-2421-4b7f-997c-1250be50b360</guid>
+      <guid>0866c78b-6459-42cf-a187-bb03823dcc88</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/VerifyCustomHtmlCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>74de4d6c-daf4-49a8-9afc-2ff4826050a8</guid>
+      <guid>a9240edb-68b2-403d-b8bc-569f56beb3f8</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/VerifyCustomHtmlCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>f25e26e8-4841-4f0d-98d4-3b65d7a2430f</guid>
+      <guid>be7c79b0-7f8e-4ef0-954d-362479ac195d</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/VerifyCustomHtmlPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>7a8e23d7-edf4-4666-ac7a-db179b679292</guid>
+      <guid>5048361d-47a3-4114-b56d-4196d574ea93</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/VerifyRedactedCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>cc547222-be30-4ac5-b6d1-f0a8576f3841</guid>
+      <guid>73b8e02c-260d-4d1f-ab58-636aa1ca0860</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/VerifyRedactedDataCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>13a09ab9-8d25-404e-aa1d-b5c17bc1c3da</guid>
+      <guid>9ca4cfed-49e9-40c2-a646-9ec34b7d57fb</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/VerifyRedactedDataPC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>130b09b8-bebd-46a3-a7df-b9c9881f7a2e</guid>
+      <guid>edb2e06f-e4ba-4c77-99b0-e215beb8ae97</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/VerifyStatesDropdownCC</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>5b24152e-3a78-4e47-a4d9-6ed5035d4975</guid>
+      <guid>603f8419-6353-4b7c-ba95-3b6a8b4f80a1</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/VerifyStatesDropdownCorp</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>455714d6-05b2-481d-aadb-e9514f286af8</guid>
+      <guid>a4af980e-c344-49b7-8638-3d4bf09484f2</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
       <testCaseId>Test Cases/BWP-Bootstrap/Payments/VerifyStatesDropdownPersonalACH</testCaseId>
-      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
 </TestSuiteEntity>
