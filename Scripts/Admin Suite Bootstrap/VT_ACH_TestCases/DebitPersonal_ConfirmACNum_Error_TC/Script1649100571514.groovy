@@ -49,7 +49,8 @@ String resText = "Fail"
 //String datText = today
 String resColumn = "Result"
 String datCloumn = "Date"
-String fileLoc = "C:\\KatalonData\\Bootstrap\\VT-Misc-Data.xlsx"
+//String fileLoc = "C:\\KatalonData\\Bootstrap\\VT-Misc-Data.xlsx"
+String fileLoc = "KatalonData/Bootstrap/VT-Misc-Data.xlsx"
 def numOfRows, dataFile, nameSheet
 
 
@@ -130,13 +131,27 @@ def numOfRows, dataFile, nameSheet
 						
 
 					CustomKeywords.'adminSuiteBootstrap.debitPersonalsetData.debitPersonal_DataDriven'(row,dataFile)
-					Thread.sleep(2000)
+					WebUI.delay(5)
 					
 						// Get Error Message and compare
 						def confirmError = findTestData(dataFile).getValue('ErrorMessage', row)
-						WebUI.verifyTextPresent(confirmError, true)
+						//WebUI.verifyTextPresent(confirmError, true)
 						
-						
+						if (WebUI.verifyTextPresent(confirmError, true))
+							{
+								println "text is present on the Receipt page for Credit Transaction"
+								
+								System.out.println('Pass Record Number: ' + row)
+								resText = "Pass"
+								CustomKeywords.'pages.WriteExcel.demoKey'(resText,datText,resColumn,datCloumn,fileLoc,nameSheet,row)
+							}
+							else
+							{
+								println "text is not present on the Receipt page for Credit Transaction"
+								System.out.println('Fail Record Number: ' + row)
+								resText = "Fail"
+								CustomKeywords.'pages.WriteExcel.demoKey'(resText,datText,resColumn,datCloumn,fileLoc,nameSheet,row)
+							}
 						
 						
 					

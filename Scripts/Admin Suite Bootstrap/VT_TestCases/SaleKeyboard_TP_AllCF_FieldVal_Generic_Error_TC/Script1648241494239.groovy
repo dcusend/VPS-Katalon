@@ -49,7 +49,8 @@ String resText = "Fail"
 //String datText = today
 String resColumn = "Result"
 String datCloumn = "Date"
-String fileLoc = "C:\\KatalonData\\Bootstrap\\VT-Misc-Data.xlsx"
+//String fileLoc = "C:\\KatalonData\\Bootstrap\\VT-Misc-Data.xlsx"
+String fileLoc = "KatalonData/Bootstrap/VT-Misc-Data.xlsx"
 def numOfRows, dataFile, nameSheet
 
 
@@ -118,17 +119,34 @@ def numOfRows, dataFile, nameSheet
 					Thread.sleep(2000)
 					
 						WebUI.click(findTestObject(path_VT + 'button_Authorization  Capture (Sale)'))
-						Thread.sleep(2000)
+						WebUI.delay(5)
 						
 						def saleKeyboardEntryLink = WebUI.modifyObjectProperty(findTestObject(path_VT + 'a_KeyboardEntry_Sale'),'href','equals',hrefAppID,true)
 						WebUI.click(saleKeyboardEntryLink)
-						Thread.sleep(2000)
+						WebUI.delay(5)
 						
 						CustomKeywords.'adminSuiteBootstrap.virtualTerminalSetData.saleKeyboard_DataDriven'(row,dataFile)
+						WebUI.delay(5)
 						
 						def verifyError = findTestData(dataFile).getValue('VerifyError', row)
 						
-						WebUI.verifyTextPresent(verifyError, true)
+						//WebUI.verifyTextPresent(verifyError, true)
+						
+						if (WebUI.verifyTextPresent(verifyError, true))
+							{
+								println "text is present on the Receipt page for Credit Transaction"
+								
+								System.out.println('Pass Record Number: ' + row)
+								resText = "Pass"
+								CustomKeywords.'pages.WriteExcel.demoKey'(resText,datText,resColumn,datCloumn,fileLoc,nameSheet,row)
+							}
+							else
+							{
+								println "text is not present on the Receipt page for Credit Transaction"
+								System.out.println('Fail Record Number: ' + row)
+								resText = "Fail"
+								CustomKeywords.'pages.WriteExcel.demoKey'(resText,datText,resColumn,datCloumn,fileLoc,nameSheet,row)
+							}
 						
 						
 					

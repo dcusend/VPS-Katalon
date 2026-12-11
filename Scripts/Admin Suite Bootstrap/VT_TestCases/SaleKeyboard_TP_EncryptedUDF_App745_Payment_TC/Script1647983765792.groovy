@@ -50,7 +50,8 @@ String resText = "Fail"
 //String datText = today
 String resColumn = "Result"
 String datCloumn = "Date"
-String fileLoc = "C:\\KatalonData\\Bootstrap\\VT-Misc-Data.xlsx"
+//String fileLoc = "C:\\KatalonData\\Bootstrap\\VT-Misc-Data.xlsx"
+String fileLoc = "KatalonData/Bootstrap/VT-Misc-Data.xlsx"
 def numOfRows, dataFile, nameSheet
 
 
@@ -113,87 +114,110 @@ def numOfRows, dataFile, nameSheet
 						
 						def saleKeyboardEntryLink = WebUI.modifyObjectProperty(findTestObject(path_VT + 'a_KeyboardEntry_Sale'),'href','equals',hrefAppID,true)
 						WebUI.click(saleKeyboardEntryLink)
-						Thread.sleep(2000)
+						WebUI.delay(5)
 						
 						def canName = findTestData(dataFile).getValue('CAN', row)
 						WebUI.setText(findTestObject(path_SaleKB + 'input_clientAccountNumber'),canName)
 						
 						
 						CustomKeywords.'adminSuiteBootstrap.virtualTerminalSetData.saleKeyboard_DataDriven'(row,dataFile)
-						Thread.sleep(2000)
+						WebUI.delay(5)
 						
-						WebUI.verifyTextPresent('Transaction Successful', true)
+						//WebUI.verifyTextPresent('Transaction Successful', true)
 						
 												
 						
-						WebUI.verifyTextPresent('Remittance ID', true)
-						WebUI.verifyTextPresent('Received', true)
 						
 						
-						WebUI.verifyTextNotPresent("UDF1", true)
-						WebUI.verifyTextNotPresent("UDF2", true)
-						WebUI.verifyTextPresent('UDF3', true)
-						WebUI.verifyTextPresent('UDF4', true)
-						WebUI.verifyTextNotPresent("UDF5", true)
-						WebUI.verifyTextPresent('UDF6', true)
-						WebUI.verifyTextPresent('UDF7', true)
-						WebUI.verifyTextPresent('UDF8', true)
-						WebUI.verifyTextPresent('UDF9', true)
-						WebUI.verifyTextPresent('UDF 10', true)
+						
+						if (WebUI.verifyTextPresent('Transaction Successful', true))
+							{
+								println "Transaction Successful text is present on the Receipt page for Credit Transaction"
+								
+								WebUI.verifyTextPresent('Remittance ID', true)
+								WebUI.verifyTextPresent('Received', true)
+								
+								
+								WebUI.verifyTextNotPresent("UDF1", true)
+								WebUI.verifyTextNotPresent("UDF2", true)
+								WebUI.verifyTextPresent('UDF3', true)
+								WebUI.verifyTextPresent('UDF4', true)
+								WebUI.verifyTextNotPresent("UDF5", true)
+								WebUI.verifyTextPresent('UDF6', true)
+								WebUI.verifyTextPresent('UDF7', true)
+								WebUI.verifyTextPresent('UDF8', true)
+								WebUI.verifyTextPresent('UDF9', true)
+								WebUI.verifyTextPresent('UDF 10', true)
+								
+								
+								WebUI.verifyTextNotPresent("Australia", true)
+								WebUI.verifyTextNotPresent("Denmark", true)
+								WebUI.verifyTextPresent('Sweden', true)
+								WebUI.verifyTextPresent('Austria', true)
+								WebUI.verifyTextNotPresent("Orange Recorded", true)
+								WebUI.verifyTextPresent('Yellow Recorded', true)
+								WebUI.verifyTextPresent('Norway', true)
+								WebUI.verifyTextPresent('Netherlands', true)
+								WebUI.verifyTextPresent('Switzerland', true)
+								WebUI.verifyTextPresent('France', true)
+								
+								
+								WebUI.verifyTextPresent('Amount', true)
+								
+								WebUI.verifyTextPresent('Total Amount', true)
+								WebUI.verifyTextPresent('Transaction Type', true)
+								
+								WebUI.verifyTextPresent('10.50', true)
+								
+								
+								WebUI.verifyTextPresent('Authorization and Capture', true)
+								
+								WebUI.verifyTextPresent('Card Information', true)
+								
+								
+																
+								cardNameV = findTestData(dataFile).getValue('CardNameV', row)
+								al1V = findTestData(dataFile).getValue('AL1', row)
+								al2V = findTestData(dataFile).getValue('AL2', row)
+								zipV = findTestData(dataFile).getValue('ZIP', row)
+								cardTypeV = findTestData(dataFile).getValue('CardType', row)
+								last4V = findTestData(dataFile).getValue('Last4', row)
+								
+								
+								WebUI.verifyTextPresent(cardNameV, true)
+								WebUI.verifyTextPresent('Address Line 1', true)
+								WebUI.verifyTextPresent('Address Line 2', true)
+								WebUI.verifyTextPresent('Country', true)
+								WebUI.verifyTextPresent('City', true)
+								WebUI.verifyTextPresent('State', true)
+								WebUI.verifyTextPresent('ZIP Code', true)
+								
+								
+								WebUI.verifyTextPresent(al1V, true)
+								WebUI.verifyTextPresent(al2V, true)
+								WebUI.verifyTextPresent('United States', true)
+								WebUI.verifyTextPresent('ARLINGTON', true)
+								WebUI.verifyTextPresent('Virginia', true)
+								WebUI.verifyTextPresent(zipV, true)
+								
+								WebUI.verifyTextPresent(cardTypeV, true)
+								WebUI.verifyTextPresent(last4V, true)
+								
+								
+								System.out.println('Pass Record Number: ' + row)
+								resText = "Pass"
+								CustomKeywords.'pages.WriteExcel.demoKey'(resText,datText,resColumn,datCloumn,fileLoc,nameSheet,row)
+							}
+							else
+							{
+								println "Transaction Successful text is not present on the Receipt page for Credit Transaction"
+								System.out.println('Fail Record Number: ' + row)
+								resText = "Fail"
+								CustomKeywords.'pages.WriteExcel.demoKey'(resText,datText,resColumn,datCloumn,fileLoc,nameSheet,row)
+							}
 						
 						
-						WebUI.verifyTextNotPresent("Australia", true)
-						WebUI.verifyTextNotPresent("Denmark", true)
-						WebUI.verifyTextPresent('Sweden', true)
-						WebUI.verifyTextPresent('Austria', true)
-						WebUI.verifyTextNotPresent("Orange Recorded", true)
-						WebUI.verifyTextPresent('Yellow Recorded', true)
-						WebUI.verifyTextPresent('Norway', true)
-						WebUI.verifyTextPresent('Netherlands', true)
-						WebUI.verifyTextPresent('Switzerland', true)
-						WebUI.verifyTextPresent('France', true)
 						
-						
-						WebUI.verifyTextPresent('Amount', true)
-						
-						WebUI.verifyTextPresent('Total Amount', true)
-						WebUI.verifyTextPresent('Transaction Type', true)
-						
-						WebUI.verifyTextPresent('10.50', true)
-						
-						
-						WebUI.verifyTextPresent('Authorization and Capture', true)
-						
-						WebUI.verifyTextPresent('Card Information', true)
-						
-						
-														
-						cardNameV = findTestData(dataFile).getValue('CardNameV', row)
-						al1V = findTestData(dataFile).getValue('AL1', row)
-						al2V = findTestData(dataFile).getValue('AL2', row)
-						zipV = findTestData(dataFile).getValue('ZIP', row)
-						cardTypeV = findTestData(dataFile).getValue('CardType', row)
-						last4V = findTestData(dataFile).getValue('Last4', row)
-						
-						
-						WebUI.verifyTextPresent(cardNameV, true)
-						WebUI.verifyTextPresent('Address Line 1', true)
-						WebUI.verifyTextPresent('Address Line 2', true)
-						WebUI.verifyTextPresent('Country', true)
-						WebUI.verifyTextPresent('City', true)
-						WebUI.verifyTextPresent('State', true)
-						WebUI.verifyTextPresent('ZIP Code', true)
-						
-						
-						WebUI.verifyTextPresent(al1V, true)
-						WebUI.verifyTextPresent(al2V, true)
-						WebUI.verifyTextPresent('United States', true)
-						WebUI.verifyTextPresent('ARLINGTON', true)
-						WebUI.verifyTextPresent('Virginia', true)
-						WebUI.verifyTextPresent(zipV, true)
-						
-						WebUI.verifyTextPresent(cardTypeV, true)
-						WebUI.verifyTextPresent(last4V, true)
 					
 					WebUI.closeBrowser()
 				}

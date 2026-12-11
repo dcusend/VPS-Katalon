@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>SplitTrueMaxCreditAmount</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>98ddae64-7d3a-4ca6-abc8-c0a8e63a0b21</testCaseGuid>
+</TestCaseEntity>
